@@ -12,5 +12,15 @@
    "sha256": "4afdb6d6174c2166b37a45dbe6dd4c3cba97afcadd03acb4437c4af9cce11410"
   }
  ],
- "skills": []
+ "skills": [
+  {
+   "id": "sumi-e-canvas-film",
+   "nombre": "sumi-e-canvas-film",
+   "descripcion": "Crear películas, cortometrajes, intros o fondos animados en un solo HTML con Canvas 2D y sonido 100 % sintetizado: acuarela / sumi-e, papel recortado o mapas 3D detallados con luz por persianas, polvo, tela, agua y personajes pixel con diálogos de bleeps de 8 bits (motor Escenarios, plantilla incluida). Guion en actos, cámara, transiciones, música y foley procedural, verificación con capturas. Modos: control (por defecto), auto y asistido; puede leer un tiquete de producción.",
+   "licencia": "CC-BY-NC-SA-4.0",
+   "version": "",
+   "archivos": 51,
+   "sha256": "b50b92381934464f1f43a7b5966ef7f0c9a8a9d979d32f6c2f1350eadb9f6f6b"
+  }
+ ]
 }

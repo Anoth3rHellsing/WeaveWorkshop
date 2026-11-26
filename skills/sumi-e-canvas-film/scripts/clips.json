@@ -1,0 +1,18 @@
+{
+  "_ayuda": "Clips para móvil (Reels, Shorts, TikTok). Cada uno: la película (en la carpeta peliculas), desde/hasta en segundos, el rótulo de gancho y el nombre del MP4. Se generan con: python herramientas/clips.py",
+  "clips": [
+    { "nombre": "desde-rejilla-duelo",       "pelicula": "desde-rejilla.html",    "desde": 350, "hasta": 391, "titulo": "Ramiro contra Ramiro" },
+    { "nombre": "desde-rejilla-contrasena",  "pelicula": "desde-rejilla.html",    "desde": 156, "hasta": 196, "titulo": "La contraseña de los espías" },
+    { "nombre": "desde-rejilla-espejo",      "pelicula": "desde-rejilla.html",    "desde": 391, "hasta": 434, "titulo": "Copiar a quien te copia" },
+    { "nombre": "servicio-secreto-teleferico","pelicula": "servicio-secreto.html", "desde": 196, "hasta": 236, "titulo": "Subida al Pico Nevado" },
+    { "nombre": "servicio-secreto-tempano",  "pelicula": "servicio-secreto.html", "desde": 296, "hasta": 350, "titulo": "El Profesor Témpano" },
+    { "nombre": "servicio-secreto-bajada",   "pelicula": "servicio-secreto.html", "desde": 406, "hasta": 466, "titulo": "Bajada sin frenos" },
+    { "nombre": "sin-sustos-semana",         "pelicula": "sin-sustos.html",       "desde": 0,   "hasta": 58,  "titulo": "Una semana de sustos" },
+    { "nombre": "sin-sustos-entrevista",     "pelicula": "sin-sustos.html",       "desde": 154, "hasta": 180, "titulo": "La entrevista más corta" },
+    { "nombre": "sin-sustos-sorpresa",       "pelicula": "sin-sustos.html",       "desde": 378, "hasta": 416, "titulo": "¡Sorpresa!" },
+    { "nombre": "planta-99-1-planta-0",      "pelicula": "planta-99.html",        "desde": 0,   "hasta": 62,  "titulo": "" },
+    { "nombre": "planta-99-2-el-contrapeso", "pelicula": "planta-99.html",        "desde": 62,  "hasta": 122, "titulo": "" },
+    { "nombre": "planta-99-3-el-agua",       "pelicula": "planta-99.html",        "desde": 122, "hasta": 182, "titulo": "" },
+    { "nombre": "planta-99-4-planta-99",     "pelicula": "planta-99.html",        "desde": 182, "hasta": 250, "titulo": "" }
+  ]
+}
