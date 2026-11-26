@@ -1,0 +1,16 @@
+{
+ "formato": 1,
+ "modulos": [
+  {
+   "id": "mt5-trading-lab",
+   "nombre": "Laboratorio MT5",
+   "descripcion": "Desarrollo e investigación de bots de MT5: importa informes del Strategy Tester, deals, .set y optimizaciones; compara, busca mesetas robustas, cruza real contra backtest y exporta informes. No ejecuta nada ni gasta saldo.",
+   "icono": "📈",
+   "backend": true,
+   "version": "1.1.1",
+   "archivos": 11,
+   "sha256": "4afdb6d6174c2166b37a45dbe6dd4c3cba97afcadd03acb4437c4af9cce11410"
+  }
+ ],
+ "skills": []
+}

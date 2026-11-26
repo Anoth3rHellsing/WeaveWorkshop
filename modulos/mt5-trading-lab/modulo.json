@@ -1,0 +1,6 @@
+{
+  "nombre": "Laboratorio MT5",
+  "descripcion": "Desarrollo e investigación de bots de MT5: importa informes del Strategy Tester, deals, .set y optimizaciones; compara, busca mesetas robustas, cruza real contra backtest y exporta informes. No ejecuta nada ni gasta saldo.",
+  "icono": "📈",
+  "backend": true
+}

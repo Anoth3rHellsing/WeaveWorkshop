@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laboratorio MT5</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="cab">
+  <span class="titulo">📈 Laboratorio MT5</span>
+  <button id="btn-actualizar" type="button" title="Releer datos de Weave y del laboratorio">
+    <svg class="icono" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7"/><path d="M21 3v6h-6"/></svg> Actualizar
+  </button>
+  <span id="frescura" class="frescura">datos de Weave: —</span>
+  <span id="activos" class="tenue">estudios activos: —</span>
+  <span class="esp"></span>
+  <span id="estado-backend" class="tenue">backend: …</span>
+</header>
+<nav class="pestanas" id="pestanas">
+  <button type="button" data-tab="estudios" class="activa">Estudios</button>
+  <button type="button" data-tab="comparar">Comparar</button>
+  <button type="button" data-tab="optimizaciones">Optimizaciones</button>
+  <button type="button" data-tab="notas">Notas</button>
+  <button type="button" data-tab="importar">Importar</button>
+  <button type="button" data-tab="sombra">Informe sombra</button>
+</nav>
+<main id="vista" aria-live="polite"></main>
+<div id="lateral"></div>
+<div id="toast" class="toast"></div>
+<noscript>Esta pestaña necesita JavaScript.</noscript>
+<script src="lib.js"></script>
+<script src="graficos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
